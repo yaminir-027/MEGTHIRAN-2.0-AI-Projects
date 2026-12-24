@@ -1,0 +1,15 @@
+Domain Name: AI/ML & Generative AI
+Domain ID: 26T-M2-AIML
+
+Section A - Technical Tasks
+T1 Build an LLM-powered application using structured prompting and API integration. Main output: Functional AI application.
+T2 Create a domain-specific RAG knowledge assistant using documents. Main output: Grounded AI Q&A system.
+T3 Build an AI document intelligence pipeline for extraction and summarization. Main output: Structured document insights.
+T4 Develop a tool-using AI agent capable of performing multi-step tasks. Main output: Functional AI agent.
+T5 Implement AI response evaluation, prompt testing and hallucination checks. Main output: AI evaluation framework.
+T6 Integrate the AI modules into a complete real-world workflow with UI/API. Main output: End-to-end AI solution.
+
+Section B - Project Catalogue
+26T-M2-AIML-P01 AI Knowledge Assistant: An AI-powered knowledge assistant that uses RAG to answer questions from an organization's approved documents, internship materials, policies and internal knowledge base.
+26T-M2-AIML-P02 Megthiran AI Support Agent: An AI assistant for interns that can answer program-related queries, explain tasks, guide project submissions, retrieve information from internship resources, and escalate unresolved queries.
+26T-M2-AIML-P03 AI Operations Agent: An AI agent that assists with internal workflows such as summarizing reports, extracting information from documents, generating structured updates, and supporting routine operational tasks.

@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1730 >>
+stream
+BT /F1 10 Tf 14 TL 40 800 Td
+(Domain Name: AI/ML & Generative AI) Tj T*
+(Domain ID: 26T-M2-AIML) Tj T*
+() Tj T*
+(Section A - Technical Tasks) Tj T*
+(T1 Build an LLM-powered application using structured prompting and API integration. Main) Tj T*
+(output: Functional AI application.) Tj T*
+(T2 Create a domain-specific RAG knowledge assistant using documents. Main output: Grounded AI) Tj T*
+(Q&A system.) Tj T*
+(T3 Build an AI document intelligence pipeline for extraction and summarization. Main output:) Tj T*
+(Structured document insights.) Tj T*
+(T4 Develop a tool-using AI agent capable of performing multi-step tasks. Main output:) Tj T*
+(Functional AI agent.) Tj T*
+(T5 Implement AI response evaluation, prompt testing and hallucination checks. Main output: AI) Tj T*
+(evaluation framework.) Tj T*
+(T6 Integrate the AI modules into a complete real-world workflow with UI/API. Main output: End-) Tj T*
+(to-end AI solution.) Tj T*
+() Tj T*
+(Section B - Project Catalogue) Tj T*
+(26T-M2-AIML-P01 AI Knowledge Assistant: An AI-powered knowledge assistant that uses RAG to) Tj T*
+(answer questions from an organization's approved documents, internship materials, policies and) Tj T*
+(internal knowledge base.) Tj T*
+(26T-M2-AIML-P02 Megthiran AI Support Agent: An AI assistant for interns that can answer) Tj T*
+(program-related queries, explain tasks, guide project submissions, retrieve information from) Tj T*
+(internship resources, and escalate unresolved queries.) Tj T*
+(26T-M2-AIML-P03 AI Operations Agent: An AI agent that assists with internal workflows such as) Tj T*
+(summarizing reports, extracting information from documents, generating structured updates, and) Tj T*
+(supporting routine operational tasks.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2093
+%%EOF
