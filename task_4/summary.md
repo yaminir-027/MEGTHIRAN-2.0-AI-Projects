@@ -1,7 +1,0 @@
-# Summary of Document (brindhaa.pdf)
-
-- **Research Objective**: The study aimed to formulate and evaluate an herbal mouth ulcer gel containing ethanol extracts of *Psidium guajava* (guava) and *Solanum nigrum* (black nightshade) leaves to harness their antioxidant and anti-inflammatory properties.
-- **Formulation Ingredients**: The gel was prepared using active herbal leaf powders, ethanol (extraction solvent), Carbopol 934 (gelling agent), glycerin (humectant), methyl paraben (preservative), triethanolamine (pH adjustment), and distilled water (vehicle).
-- **Literature & Biological Basis**: Prior research highlights that extracts from *Psidium guajava* and *Solanum nigrum* possess rich phytoconstituents (such as phenolic compounds and flavonoids) demonstrating significant antibacterial, antifungal, wound-healing, and anti-inflammatory activities.
-- **Evaluation Parameters**: The formulated herbal gel was tested for physicochemical properties (such as pH, spreadability, viscosity, homogeneity, and extrudability) as well as biological efficacy including antioxidant activity (DPPH and FRAP assays) and anti-inflammatory potential (egg albumin denaturation method).
-- **Conclusion**: The formulated herbal mouth ulcer gel exhibited satisfactory physical characteristics, along with appreciable antioxidant and anti-inflammatory activities, supporting its potential as an effective and patient-friendly therapeutic option for mouth ulcer management.
