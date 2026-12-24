@@ -1,0 +1,40 @@
+SOURCE: Megthiran public website (www.megthiran.in), Megsyra Solutions. This describes MEGTHIRAN 1.0.
+NOTE: If this conflicts with the MEGTHIRAN 2.0 information (program_2_0_email.txt), the 2.0 information is correct for current interns.
+
+Website purpose:
+Megthiran (MEGSYRA) is an internship and skill-development portal by Megsyra Solutions. Students gain practical experience through internships, projects, technical tasks, webinars and mentor guidance.
+
+Main features advertised:
+- 75+ industry domains: 50+ technology domains and 25+ non-technology domains.
+- 300+ projects and 150+ practical tasks.
+- Remote internship opportunities.
+- Mentor guidance.
+- Technical webinars.
+- Project-based learning.
+
+MEGTHIRAN 2.0 packages (4 packages; WhatsApp community groups: General, Basic, Premium, Elite):
+1. General - price 49 (reported by an intern; currency not confirmed).
+2. Basic - price 99 (reported by an intern; currency not confirmed).
+3. Premium - price 199 (reported by an intern; currency not confirmed). Premium interns get 25 days, 6 tasks and 2 projects (from the official 2.0 email).
+4. Elite - price 299 (reported by an intern; currency not confirmed).
+Only the Premium package details (duration, tasks, projects) are known. For General, Basic and Elite, only the names and reported prices are known; do not guess their duration, tasks or projects. The website also lists different Premium prices (Rs 129 and Rs 99) for Megthiran 1.0, so prices must be confirmed with the coordinator (megsyrasolutions@gmail.com).
+
+Premium Package listed on the website (Megthiran 1.0):
+- Price: Rs 129 on the homepage (the detailed package page also mentions Rs 99, so the price needs confirmation).
+- Duration: 30 days.
+- Projects: 2.
+- Tasks: 3.
+- Webinars: 2.
+
+Contact details on the website:
+- Website: https://www.megthiran.in
+- Email: megsyrasolutions@gmail.com
+- Phone: +91 87783 78452 and +91 91507 89356
+
+Not confirmed by the website (do not claim these; ask the organization):
+- Whether it provides an AI assistant builder.
+- Whether AI/ML projects are available to every intern.
+- Whether it provides API access.
+- Which AI models or frameworks it supports.
+- Whether it offers deployment or hosting.
+- Whether dedicated AI mentors are available.

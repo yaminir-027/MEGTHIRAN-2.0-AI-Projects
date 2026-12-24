@@ -1,0 +1,23 @@
+SOURCE: Megthiran Drive domain documents (Technical Domains)
+
+PROGRAM FACTS (each domain has 6 tasks T1-T6 and 3 projects P01-P03; interns pick any 2 projects):
+
+AI/ML & Generative AI: T1 LLM app with structured prompting + API; T2 domain-specific RAG assistant; T3 AI document intelligence (extraction + summarization); T4 tool-using AI agent; T5 AI evaluation, prompt testing, hallucination checks; T6 integrate AI modules into end-to-end workflow with UI/API. Projects: P01 AI Knowledge Assistant; P02 Megthiran AI Support Agent; P03 AI Operations Agent.
+
+AI Automation & No-Code: T1 map repetitive processes with workflow diagrams; T2 form-to-database workflow; T3 automated email/notification/follow-up workflows; T4 connect apps via APIs/webhooks; T5 add AI for classification/summarization/decisions; T6 multi-step automation with monitoring, error handling, human approval. Projects: P01 Megthiran Registration & Communication Automation; P02 Lead Management Automation; P03 AI Operations Agent.
+
+App Development: T1 cross-platform app architecture with reusable components; T2 onboarding, authentication, role-based flows; T3 state management with forms and validation; T4 REST APIs with loading/error handling; T5 offline storage, notifications, background sync; T6 AI feature, testing, production release build. Projects: P01 Megthiran Intern Companion App; P02 Field & Operations App; P03 AI-Powered Student Productivity App.
+
+Data Science with Python: T1 clean/validate dataset; T2 statistical analysis + feature engineering; T3 build and compare ML models; T4 optimize model with validation/tuning; T5 explainable AI; T6 prediction pipeline with API/dashboard. Projects: P01 Megthiran Internship Demand Prediction; P02 Lead Conversion Prediction; P03 Manvaasam Crop Demand Prediction.
+
+Data Analytics: T1 collect/clean business dataset; T2 exploratory analysis; T3 define KPIs and monitoring framework; T4 interactive dashboard; T5 anomaly/performance/trend analysis; T6 AI-assisted decision report. Projects: P01 Megthiran Internship Intelligence Dashboard; P02 Business Performance Intelligence; P03 Growth & Campaign Analytics.
+
+Cybersecurity: T1 security assessment of a controlled web app; T2 secure authentication, authorization, role-based access; T3 API security, input validation, secrets, dependency risks; T4 vulnerability scanning and prioritization; T5 AI app security (prompt injection, data exposure); T6 remediation controls and secure-development checklist. Projects: P01 Web Security Assessment Lab; P02 Secure Megthiran Internship Platform; P03 AI Application Security & Governance Framework.
+
+Full Stack Web Development: T1 responsive landing page; T2 role-based auth and dashboards; T3 CRUD module with database; T4 REST APIs integrated with frontend; T5 search, filtering, analytics, activity tracking; T6 deploy with Git, environment config, documentation. Projects: P01 Megthiran Internship Management Portal; P02 Operations & Workflow Portal; P03 Client & Industry Engagement Platform.
+
+Python Development: T1 modular Python utility; T2 FastAPI REST service; T3 PostgreSQL/SQLite integration; T4 external API integration; T5 authentication, logging, error handling, env config; T6 containerize, test, deploy with documentation. Projects: P01 Internal Automation API; P02 Megthiran Internship Backend; P03 Automated Reporting Engine.
+
+UI/UX Design: T1 user research, competitor analysis; T2 personas, journey maps, problem statements; T3 information architecture and user flows; T4 Figma design system; T5 responsive high-fidelity screens and interactive prototype; T6 usability testing and iteration. Projects: P01 Megthiran 2.0 Platform UX (discovery to completion journey); P02 Business Platform UX (internal operations, workflows, dashboards); P03 AI Assistant Product Experience (conversational flows, AI responses, error states, human handoff).
+
+Non-technical domains (Business Development & Sales, Content Writing, Digital Marketing, Graphic Design, HR & Talent Management, Video Editing & Content Creation): full task and project details are in non_technical_domains.txt.
