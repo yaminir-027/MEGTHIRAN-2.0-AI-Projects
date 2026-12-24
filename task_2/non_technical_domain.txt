@@ -1,0 +1,79 @@
+SOURCE: Megthiran Drive - Non Technical Domains documents. Each domain has 6 tasks (T1-T6) and 3 projects (P01-P03). Interns pick any 2 projects. Non-technical domains: Business Development & Sales, Content Writing, Digital Marketing, Graphic Design, HR & Talent Management, Video Editing & Content Creation.
+
+=== Business Development & Sales (Domain ID: 26NT-M2-BDS) ===
+Tasks:
+T1 Define an Ideal Customer Profile (ICP) and develop customer personas. Output: ICP + customer profile.
+T2 Conduct market, competitor and industry intelligence research. Output: market intelligence report.
+T3 Build and qualify a B2B lead pipeline using structured prospecting methods. Output: qualified lead database.
+T4 Develop a consultative sales pitch and solution proposal based on customer needs. Output: sales pitch + proposal.
+T5 Design a CRM-based follow-up, lead nurturing and opportunity tracking workflow. Output: sales pipeline system.
+T6 Develop a measurable business growth strategy with acquisition, conversion and partnership KPIs. Output: B2B growth strategy.
+Projects:
+P01 (26NT-M2-BDS-P01) B2B Lead Generation System: a structured B2B prospecting system for identifying potential industries, organizations and decision-makers, qualifying leads and organizing them into a measurable sales pipeline.
+P02 (26NT-M2-BDS-P02) Industry Partnership Proposal: identify relevant industry opportunities and develop customized partnership proposals for a company, covering customer needs, value propositions, collaboration models and follow-up strategy.
+P03 (26NT-M2-BDS-P03) Business Growth Strategy for a Company: a data-driven growth plan covering target markets, acquisition channels, sales funnel, partnerships, conversion strategy, KPIs and scalable growth opportunities.
+
+=== Content Writing (Domain ID: 26NT-M2-CW) ===
+Tasks:
+T1 Research a target audience and develop a brand-specific content brief. Output: audience and content research.
+T2 Create SEO-focused content based on search intent and keyword strategy. Output: SEO article.
+T3 Write conversion-focused website and product/service copy. Output: website copy set.
+T4 Develop a consistent brand voice and create social media content. Output: brand voice + social content.
+T5 Create an email/newsletter sequence for audience nurturing. Output: email campaign.
+T6 Build a multi-channel content strategy with calendar, themes and performance metrics. Output: complete content strategy.
+Projects:
+P01 (26NT-M2-CW-P01) Megthiran Content & SEO Hub: a structured content ecosystem for Megthiran covering SEO articles, internship guides, FAQs, website content and supporting social media content.
+P02 (26NT-M2-CW-P02) Website Content Revamp: research and rewrite an organization's website content with clear brand messaging, SEO optimization, service descriptions, calls-to-action and consistent brand voice.
+P03 (26NT-M2-CW-P03) Content Marketing Campaign: a complete content campaign covering audience research, campaign messaging, blogs, social content, email communication and conversion-focused copy.
+
+=== Digital Marketing (Domain ID: 26NT-M2-DM) ===
+Tasks:
+T1 Conduct a digital presence, audience and competitor audit. Output: digital growth audit.
+T2 Build keyword research, search-intent and SEO opportunity analysis. Output: SEO strategy report.
+T3 Develop an AI-assisted multi-platform content and campaign strategy. Output: content and campaign plan.
+T4 Design a lead-generation campaign with landing-page and conversion strategy. Output: lead generation campaign.
+T5 Analyze campaign performance using reach, engagement, CTR, leads and conversion metrics. Output: marketing performance dashboard.
+T6 Optimize the campaign based on data and create a complete growth strategy. Output: growth optimization report.
+Projects:
+P01 (26NT-M2-DM-P01) Megthiran 2.0 Growth Campaign: develop and execute a digital growth campaign for Megthiran 2.0 covering audience research, content strategy, SEO, lead generation, campaign tracking and conversion optimization.
+P02 (26NT-M2-DM-P02) Digital Growth Strategy: a data-driven digital marketing strategy to improve an organization's online visibility, audience acquisition, engagement and qualified lead generation across relevant digital channels.
+P03 (26NT-M2-DM-P03) Lead Generation & Conversion Campaign: design a complete B2B/B2C lead funnel covering audience targeting, campaign creatives, landing-page strategy, lead capture, nurturing and conversion measurement.
+
+=== Graphic Design (Domain ID: 26NT-M2-GD) ===
+Tasks:
+T1 Conduct a brand visual audit and develop a creative direction. Output: brand moodboard + visual direction.
+T2 Create a scalable social media design system with reusable components. Output: social media template system.
+T3 Design a multi-format digital campaign across social, web and promotional channels. Output: campaign creative set.
+T4 Develop AI-assisted visual concepts and refine them into brand-consistent designs. Output: AI-assisted creative assets.
+T5 Create reusable brand templates for recurring business communication. Output: brand template library.
+T6 Build a complete campaign identity with visual guidelines and production-ready assets. Output: mini brand/campaign system.
+Projects:
+P01 (26NT-M2-GD-P01) Megthiran 2.0 Visual Campaign System: a complete visual identity system for Megthiran 2.0 covering social media creatives, promotional materials, digital banners, templates and campaign guidelines.
+P02 (26NT-M2-GD-P02) Digital Brand System: a reusable digital design system for an organization covering social media templates, presentations, announcements, promotional materials and brand-consistent visual assets.
+P03 (26NT-M2-GD-P03) Product Launch Creative Campaign: design a complete visual campaign for launching a product/service, including campaign concept, digital creatives, promotional graphics and platform-specific adaptations.
+
+=== HR & Talent Management (Domain ID: 26NT-M2-HRTM) ===
+Tasks:
+T1 Develop competency-based job descriptions and candidate personas for real roles. Output: JD + competency framework.
+T2 Design a structured candidate sourcing and screening workflow. Output: recruitment workflow.
+T3 Create an interview framework with competency-based questions and evaluation criteria. Output: interview and assessment kit.
+T4 Build a digital onboarding journey with automated communication and resources. Output: employee onboarding workflow.
+T5 Design an employee engagement and feedback system using measurable indicators. Output: engagement framework.
+T6 Develop an HR analytics and AI-assisted talent decision framework. Output: talent insights report.
+Projects:
+P01 (26NT-M2-HRTM-P01) Megthiran Talent Acquisition System: an end-to-end internship recruitment workflow covering applications, screening, domain allocation, mentor coordination, onboarding and candidate communication.
+P02 (26NT-M2-HRTM-P02) Talent & Onboarding Framework: a structured talent management system for an organization covering role definitions, competency mapping, recruitment, onboarding, employee development and feedback.
+P03 (26NT-M2-HRTM-P03) AI-Assisted HR Operations System: an AI-assisted HR workflow for candidate information extraction, screening support, interview coordination, onboarding communication and HR reporting, with human review at decision points.
+
+=== Video Editing & Content Creation (Domain ID: 26NT-M2-VECC) ===
+Tasks:
+T1 Develop a short-form video concept using audience research, hooks and storytelling. Output: video concept + storyboard.
+T2 Edit a vertical short-form video with pacing, transitions, captions and branding. Output: social media reel.
+T3 Create an AI-assisted voice, subtitle and visual enhancement workflow. Output: enhanced video asset.
+T4 Produce an educational/explainer video using structured storytelling. Output: explainer video.
+T5 Create a multi-video content series with consistent branding and format. Output: 3-5 video series.
+T6 Analyze video performance metrics and optimize content for retention and engagement. Output: video performance and optimization report.
+Projects:
+P01 (26NT-M2-VECC-P01) Megthiran 2.0 Launch Video Campaign: a complete launch campaign of promotional reels, program explainers, internship highlights and branded short-form content for Megthiran 2.0.
+P02 (26NT-M2-VECC-P02) Brand Storytelling Series: a multi-video series that communicates an organization's vision, products, initiatives, team culture and impact through consistent visual storytelling.
+P03 (26NT-M2-VECC-P03) Product & Service Video Campaign: develop a complete promotional video campaign for a product or service, including concept development, scripting, production, editing and platform-specific versions.

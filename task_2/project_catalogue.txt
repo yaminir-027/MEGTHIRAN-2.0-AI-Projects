@@ -1,0 +1,214 @@
+===== TECHNICAL DOMAINS =====
+
+[AI Automation & No-Code (Domain ID: 26T-M2-AAN)]
+Section A – Technical Tasks:
+- T1: Identify repetitive business processes and map them using workflow diagrams (Main Output: Automation opportunity map)
+- T2: Build a form-to-database workflow with automated data processing (Main Output: Automated data pipeline)
+- T3: Create automated email, notification and follow-up workflows (Main Output: Communication automation)
+- T4: Connect multiple applications using APIs/webhooks and synchronize data (Main Output: Integrated workflow)
+- T5: Add AI for classification, summarization, extraction or decision support (Main Output: AI-assisted automation)
+- T6: Build a multi-step automated workflow with monitoring, error handling and human approval (Main Output: Production-ready automation)
+
+Section B – Project Catalogue:
+- 26T-M2-AAN-P01 (Megthiran Registration & Communication Automation): Automate the flow from intern registration and data collection to confirmation emails, domain information, mentor allocation notifications and submission reminders.
+- 26T-M2-AAN-P02 (Lead Management Automation): Build an automated workflow for capturing leads, categorizing prospects, assigning follow-ups, sending personalized communication and updating lead status.
+- 26T-M2-AAN-P03 (AI Operations Agent): Develop an AI-assisted workflow that processes internal data/documents, generates summaries, prepares reports, triggers routine actions and routes important decisions for human approval.
+
+[AI/ML & Generative AI (Domain ID: 26T-M2-AIML)]
+Section A – Technical Tasks:
+- T1: Build an LLM-powered application using structured prompting and API integration (Main Output: Functional AI application)
+- T2: Create a domain-specific RAG knowledge assistant using documents (Main Output: Grounded AI Q&A system)
+- T3: Build an AI document intelligence pipeline for extraction and summarization (Main Output: Structured document insights)
+- T4: Develop a tool-using AI agent capable of performing multi-step tasks (Main Output: Functional AI agent)
+- T5: Implement AI response evaluation, prompt testing and hallucination checks (Main Output: AI evaluation framework)
+- T6: Integrate the AI modules into a complete real-world workflow with UI/API (Main Output: End-to-end AI solution)
+
+Section B – Project Catalogue:
+- 26T-M2-AIML-P01 (AI Knowledge Assistant): An AI-powered knowledge assistant that uses RAG to answer questions from an organization's approved documents, internship materials, policies and internal knowledge base.
+- 26T-M2-AIML-P02 (Megthiran AI Support Agent): An AI assistant for interns that can answer program-related queries, explain tasks, guide project submissions, retrieve information from internship resources, and escalate unresolved queries.
+- 26T-M2-AIML-P03 (AI Operations Agent): An AI agent that assists with internal workflows such as summarizing reports, extracting information from documents, generating structured updates, and supporting routine operational tasks.
+
+[App Development (Domain ID: 26T-M2-AD)]
+Section A – Technical Tasks:
+- T1: Design and implement a modern cross-platform app architecture with reusable components (Main Output: Functional multi-screen app)
+- T2: Build onboarding, authentication and role-based user flows (Main Output: Complete user access flow)
+- T3: Implement state management with forms, validation and dynamic data (Main Output: Interactive app module)
+- T4: Integrate REST APIs and handle loading, errors and real-time data updates (Main Output: API-connected mobile app)
+- T5: Implement offline-first storage, notifications and background data synchronization (Main Output: Resilient mobile experience)
+- T6: Integrate an AI-powered feature, perform testing and prepare a production release build (Main Output: Release-ready mobile application)
+
+Section B – Project Catalogue:
+- 26T-M2-AD-P01 (Megthiran Intern Companion App): A mobile platform for interns to view tasks, project requirements, deadlines, announcements, mentor updates and submission status in one place.
+- 26T-M2-AD-P02 (Field & Operations App): A mobile operations application for recording field activities, updating tasks, capturing data, syncing records and tracking operational progress even with limited connectivity.
+- 26T-M2-AD-P03 (AI-Powered Student Productivity App): A productivity application that combines task planning, reminders, progress tracking and an AI assistant to help students organize and complete their work.
+
+[Cybersecurity (Domain ID: 26T-M2-CS)]
+Section A – Technical Tasks:
+- T1: Perform a security assessment of a controlled web application and identify common application risks (Main Output: Security assessment report)
+- T2: Implement secure authentication, authorization and role-based access controls (Main Output: Secure identity module)
+- T3: Assess API security, input validation, secrets and dependency risks in a controlled environment (Main Output: API security report)
+- T4: Perform vulnerability scanning and prioritize findings based on business impact (Main Output: Vulnerability & risk register)
+- T5: Analyze security risks in an AI-powered application, including prompt injection and data exposure scenarios (Main Output: AI security assessment)
+- T6: Develop remediation controls and create a complete secure-development checklist (Main Output: Security remediation framework)
+
+Section B – Project Catalogue:
+- 26T-M2-CS-P01 (Web Security Assessment Lab): A controlled security testing environment for assessing authentication, APIs, input handling, dependencies and common web application risks, followed by remediation recommendations.
+- 26T-M2-CS-P02 (Secure Megthiran Internship Platform): Design and implement security controls for an internship platform, including role-based access, secure authentication, data protection, API security and audit logging.
+- 26T-M2-CS-P03 (AI Application Security & Governance Framework): Develop a practical security framework for an organization's AI applications covering prompt security, sensitive-data protection, access control, AI output validation, logging and human oversight.
+
+[Data Analytics (Domain ID: 26T-M2-DA)]
+Section A – Technical Tasks:
+- T1: Collect, clean and validate a real-world business dataset (Main Output: Analysis-ready dataset)
+- T2: Perform exploratory analysis to identify trends, patterns and anomalies (Main Output: EDA & insight report)
+- T3: Define business KPIs and build a KPI monitoring framework (Main Output: KPI metrics sheet)
+- T4: Create an interactive dashboard with filters, drill-downs and dynamic visuals (Main Output: Business intelligence dashboard)
+- T5: Perform anomaly, performance and trend analysis to identify business issues (Main Output: Analytical findings report)
+- T6: Generate an AI-assisted decision report with insights, recommendations and visual evidence (Main Output: Management decision report)
+
+Section B – Project Catalogue:
+- 26T-M2-DA-P01 (Megthiran Internship Intelligence Dashboard): An analytics platform to track registrations, domains, package selection, mentor allocation, task completion, project submissions and intern performance.
+- 26T-M2-DA-P02 (Business Performance Intelligence): A management dashboard that analyzes leads, projects, team activities, conversions, revenue-related metrics and operational KPIs to support business decisions.
+- 26T-M2-DA-P03 (Growth & Campaign Analytics): An analytics solution that combines marketing, website, social media and campaign data to measure reach, engagement, lead generation, conversion and growth trends.
+
+[Data Science with Python (Domain ID: 26T-M2-DSP)]
+Section A – Technical Tasks:
+- T1: Prepare, clean and validate a real-world dataset using Python (Main Output: Analysis-ready dataset)
+- T2: Perform statistical analysis and feature engineering to identify meaningful predictors (Main Output: Feature engineering report)
+- T3: Build and compare multiple machine learning models for a real prediction problem (Main Output: Model comparison report)
+- T4: Optimize the selected model using appropriate validation and tuning techniques (Main Output: Optimized ML model)
+- T5: Apply explainable AI techniques to understand model predictions and potential bias (Main Output: Model interpretability report)
+- T6: Build a prediction pipeline and expose the model through a usable API/dashboard (Main Output: Deployable ML solution)
+
+Section B – Project Catalogue:
+- 26T-M2-DSP-P01 (Megthiran Internship Demand Prediction): A predictive analytics system that analyzes historical internship data to identify patterns and estimate future domain/package demand for better program planning.
+- 26T-M2-DSP-P02 (Lead Conversion Prediction): A machine learning solution that analyzes lead characteristics and engagement data to estimate conversion likelihood and support business development decisions.
+- 26T-M2-DSP-P03 (Manvaasam Crop Demand Prediction): A predictive model that analyzes agricultural and market-related data to estimate crop demand and support planning for the Manvaasam ecosystem.
+
+[Full Stack Web Development (Domain ID: 26T-M2-FSWD)]
+Section A – Technical Tasks:
+- T1: Build a modern responsive landing page with reusable components (Main Output: Responsive web interface)
+- T2: Build a role-based authentication & dashboard system (Main Output: Login + User/Admin dashboards)
+- T3: Develop a CRUD-based business module with database integration (Main Output: Functional data management module)
+- T4: Build and integrate REST APIs with frontend (Main Output: API-connected application)
+- T5: Add search, filtering, analytics and activity tracking (Main Output: Business dashboard features)
+- T6: Deploy the application with Git, environment configuration and documentation (Main Output: Live production-ready application)
+
+Section B – Project Catalogue:
+- 26T-M2-FSWD-P01 (Megthiran Internship Management Portal): A full-stack platform to manage intern registration, domain selection, application status, mentor allocation, task/project submissions, and internship progress from a centralized dashboard.
+- 26T-M2-FSWD-P02 (Operations & Workflow Portal): An internal operations platform for managing team members, tasks, projects, deadlines, progress status, activity tracking, and workflow coordination through role-based dashboards.
+- 26T-M2-FSWD-P03 (Client & Industry Engagement Platform): A B2B engagement platform for managing industry registrations, business requirements, leads, communication records, partnership opportunities, and project/service progress.
+
+[Python Development (Domain ID: 26T-M2-PY)]
+Section A – Technical Tasks:
+- T1: Build a modular Python utility for a real business workflow (Main Output: Reusable Python module)
+- T2: Develop a FastAPI REST service with request validation and documentation (Main Output: Production-style API)
+- T3: Integrate PostgreSQL/SQLite with the API and implement database operations (Main Output: Database-backed service)
+- T4: Integrate external APIs and process real-time/third-party data (Main Output: API integration module)
+- T5: Implement authentication, logging, error handling and environment-based configuration (Main Output: Secure backend service)
+- T6: Containerize, test and deploy the Python application with technical documentation (Main Output: Deployable Python service)
+
+Section B – Project Catalogue:
+- 26T-M2-PY-P01 (Internal Automation API): A Python/FastAPI service that provides reusable APIs for internal workflows such as task tracking, team updates, records and operational data processing.
+- 26T-M2-PY-P02 (Megthiran Internship Backend): A scalable backend system for intern registration, domain selection, mentor allocation, task/project tracking, submissions and status management.
+- 26T-M2-PY-P03 (Automated Reporting Engine): A Python-based reporting service that collects structured data, processes it, generates management reports and prepares automated summaries for internal use.
+
+[UI/UX Design (Domain ID: 26T-M2-UIUX)]
+Section A – Technical Tasks:
+- T1: Conduct user research, competitor analysis and problem discovery (Main Output: Research & UX insights)
+- T2: Create user personas, journey maps and problem statements (Main Output: UX strategy document)
+- T3: Design information architecture and end-to-end user flows (Main Output: User flow + IA)
+- T4: Build a scalable Figma design system with components, variants and design tokens (Main Output: Reusable design system)
+- T5: Create responsive high-fidelity screens and interactive prototype (Main Output: Functional prototype)
+- T6: Conduct usability testing, analyze feedback and iterate the product (Main Output: Validated final prototype)
+
+Section B – Project Catalogue:
+- 26T-M2-UIUX-P01 (Megthiran 2.0 Platform UX): Design a complete internship experience covering discovery, registration, domain selection, dashboard, task/project tracking, submissions and completion journey.
+- 26T-M2-UIUX-P02 (Business Platform UX): Design a scalable product experience for a company's internal operations, team workflows, project management and management dashboards.
+- 26T-M2-UIUX-P03 (AI Assistant Product Experience): Design a user-centered AI assistant interface with conversational flows, prompt interactions, AI responses, error states, feedback mechanisms and human handoff.
+
+===== NON-TECHNICAL DOMAINS =====
+
+[Business Development & Sales (Domain ID: 26NT-M2-BDS)]
+Section A – Technical Tasks:
+- T1: Define an Ideal Customer Profile (ICP) and develop customer personas (Main Output: ICP + customer profile)
+- T2: Conduct market, competitor and industry intelligence research (Main Output: Market intelligence report)
+- T3: Build and qualify a B2B lead pipeline using structured prospecting methods (Main Output: Qualified lead database)
+- T4: Develop a consultative sales pitch and solution proposal based on customer needs (Main Output: Sales pitch + proposal)
+- T5: Design a CRM-based follow-up, lead nurturing and opportunity tracking workflow (Main Output: Sales pipeline system)
+- T6: Develop a measurable business growth strategy with acquisition, conversion and partnership KPIs (Main Output: B2B growth strategy)
+
+Section B – Project Catalogue:
+- 26NT-M2-BDS-P01 (B2B Lead Generation System): Develop a structured B2B prospecting system for identifying potential industries, organizations and decision-makers, qualifying leads and organizing them into a measurable sales pipeline.
+- 26NT-M2-BDS-P02 (Industry Partnership Proposal): Identify relevant industry opportunities and develop customized partnership proposals for a company, covering customer needs, value propositions, collaboration models and follow-up strategy.
+- 26NT-M2-BDS-P03 (Business Growth Strategy for a Company): Develop a data-driven growth plan covering target markets, acquisition channels, sales funnel, partnerships, conversion strategy, KPIs and scalable growth opportunities.
+
+[Graphic Design (Domain ID: 26NT-M2-GD)]
+Section A – Technical Tasks:
+- T1: Conduct a brand visual audit and develop a creative direction (Main Output: Brand moodboard + visual direction)
+- T2: Create a scalable social media design system with reusable components (Main Output: Social media template system)
+- T3: Design a multi-format digital campaign across social, web and promotional channels (Main Output: Campaign creative set)
+- T4: Develop AI-assisted visual concepts and refine them into brand-consistent designs (Main Output: AI-assisted creative assets)
+- T5: Create reusable brand templates for recurring business communication (Main Output: Brand template library)
+- T6: Build a complete campaign identity with visual guidelines and production-ready assets (Main Output: Mini brand/campaign system)
+
+Section B – Project Catalogue:
+- 26NT-M2-GD-P01 (Megthiran 2.0 Visual Campaign System): Create a complete visual identity system for Megthiran 2.0 covering social media creatives, promotional materials, digital banners, templates and campaign guidelines.
+- 26NT-M2-GD-P02 (Digital Brand System): Develop a reusable digital design system for an organization covering social media templates, presentations, announcements, promotional materials and brand-consistent visual assets.
+- 26NT-M2-GD-P03 (Product Launch Creative Campaign): Design a complete visual campaign for launching a product/service, including campaign concept, digital creatives, promotional graphics and platform-specific adaptations.
+
+[Digital Marketing (Domain ID: 26NT-M2-DM)]
+Section A – Technical Tasks:
+- T1: Conduct a digital presence, audience and competitor audit (Main Output: Digital growth audit)
+- T2: Build keyword research, search-intent and SEO opportunity analysis (Main Output: SEO strategy report)
+- T3: Develop an AI-assisted multi-platform content and campaign strategy (Main Output: Content & campaign plan)
+- T4: Design a lead-generation campaign with landing-page and conversion strategy (Main Output: Lead generation campaign)
+- T5: Analyze campaign performance using reach, engagement, CTR, leads and conversion metrics (Main Output: Marketing performance dashboard)
+- T6: Optimize the campaign based on data and create a complete growth strategy (Main Output: Growth optimization report)
+
+Section B – Project Catalogue:
+- 26NT-M2-DM-P01 (Megthiran 2.0 Growth Campaign): Develop and execute a digital growth campaign for Megthiran 2.0 covering audience research, content strategy, SEO, lead generation, campaign tracking and conversion optimization.
+- 26NT-M2-DM-P02 (Digital Growth Strategy): Build a data-driven digital marketing strategy to improve an organization's online visibility, audience acquisition, engagement and qualified lead generation across relevant digital channels.
+- 26NT-M2-DM-P03 (Lead Generation & Conversion Campaign): Design a complete B2B/B2C lead funnel covering audience targeting, campaign creatives, landing-page strategy, lead capture, nurturing and conversion measurement.
+
+[Content Writing (Domain ID: 26NT-M2-CW)]
+Section A – Technical Tasks:
+- T1: Research a target audience and develop a brand-specific content brief (Main Output: Audience & content research)
+- T2: Create SEO-focused content based on search intent and keyword strategy (Main Output: SEO article)
+- T3: Write conversion-focused website and product/service copy (Main Output: Website copy set)
+- T4: Develop a consistent brand voice and create social media content (Main Output: Brand voice + social content)
+- T5: Create an email/newsletter sequence for audience nurturing (Main Output: Email campaign)
+- T6: Build a multi-channel content strategy with calendar, themes and performance metrics (Main Output: Complete content strategy)
+
+Section B – Project Catalogue:
+- 26NT-M2-CW-P01 (Megthiran Content & SEO Hub): Develop a structured content ecosystem for Megthiran covering SEO articles, internship guides, FAQs, website content and supporting social media content.
+- 26NT-M2-CW-P02 (Website Content Revamp): Research and rewrite an organization's website content with clear brand messaging, SEO optimization, service descriptions, calls-to-action and consistent brand voice.
+- 26NT-M2-CW-P03 (Content Marketing Campaign): Create a complete content campaign covering audience research, campaign messaging, blogs, social content, email communication and conversion-focused copy.
+
+[HR & Talent Management (Domain ID: 26NT-M2-HRTM)]
+Section A – Technical Tasks:
+- T1: Develop competency-based job descriptions and candidate personas for real roles (Main Output: JD + competency framework)
+- T2: Design a structured candidate sourcing and screening workflow (Main Output: Recruitment workflow)
+- T3: Create an interview framework with competency-based questions and evaluation criteria (Main Output: Interview & assessment kit)
+- T4: Build a digital onboarding journey with automated communication and resources (Main Output: Employee onboarding workflow)
+- T5: Design an employee engagement and feedback system using measurable indicators (Main Output: Engagement framework)
+- T6: Develop an HR analytics and AI-assisted talent decision framework (Main Output: Talent insights report)
+
+Section B – Project Catalogue:
+- 26NT-M2-HRTM-P01 (Megthiran Talent Acquisition System): Design an end-to-end internship recruitment workflow covering applications, screening, domain allocation, mentor coordination, onboarding and candidate communication.
+- 26NT-M2-HRTM-P02 (Talent & Onboarding Framework): Develop a structured talent management system for an organization covering role definitions, competency mapping, recruitment, onboarding, employee development and feedback.
+- 26NT-M2-HRTM-P03 (AI-Assisted HR Operations System): Design an AI-assisted HR workflow for candidate information extraction, screening support, interview coordination, onboarding communication and HR reporting, with human review at decision points.
+
+[Video Editing & Content Creation (Domain ID: 26NT-M2-VECC)]
+Section A – Technical Tasks:
+- T1: Develop a short-form video concept using audience research, hooks and storytelling (Main Output: Video concept + storyboard)
+- T2: Edit a vertical short-form video with pacing, transitions, captions and branding (Main Output: Social media reel)
+- T3: Create an AI-assisted voice, subtitle and visual enhancement workflow (Main Output: Enhanced video asset)
+- T4: Produce an educational/explainer video using structured storytelling (Main Output: Explainer video)
+- T5: Create a multi-video content series with consistent branding and format (Main Output: 3–5 video series)
+- T6: Analyze video performance metrics and optimize content for retention and engagement (Main Output: Video performance & optimization report)
+
+Section B – Project Catalogue:
+- 26NT-M2-VECC-P01 (Megthiran 2.0 Launch Video Campaign): Create a complete launch campaign consisting of promotional reels, program explainers, internship highlights and branded short-form content for Megthiran 2.0.
+- 26NT-M2-VECC-P02 (Brand Storytelling Series): Produce a multi-video series that communicates an organization's vision, products, initiatives, team culture and impact through consistent visual storytelling.
+- 26NT-M2-VECC-P03 (Product & Service Video Campaign): Develop a complete promotional video campaign for a product or service, including concept development, scripting, production, editing and platform-specific versions.
+-

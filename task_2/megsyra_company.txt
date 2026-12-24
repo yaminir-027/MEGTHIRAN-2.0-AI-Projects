@@ -1,0 +1,44 @@
+SOURCE: Megsyra Solutions company website (www.megsyra.in). General company information.
+NOTE: For current MEGTHIRAN 2.0 tasks, projects, domains and duration, the 2.0 email and Drive documents are more accurate than this page.
+
+About Megsyra Solutions:
+Megsyra Solutions is a technology, education and digital innovation organization based in Chennai, Tamil Nadu, India (industry: Technology, Information and Internet). Tagline: Innovate. Cultivate. Sustain.
+
+Main services:
+1. Skill Development - technical and professional training.
+2. Internship Programs - structured internship learning.
+3. Project-Based Learning - practical academic and industry projects.
+4. Website Development - responsive websites.
+5. Application Development - web and mobile applications.
+6. UI/UX Design - user interface and experience design.
+7. Software Solutions - customized software.
+8. Institutional Training - training for colleges and schools.
+9. Corporate Training - organization-specific training.
+10. Customized Technology - solutions based on business requirements.
+
+Megthiran internship (as advertised on the company website):
+- Domains listed: AI and Machine Learning, Web Development, Data Science, UI/UX Design, Cybersecurity, Cloud Computing. (The MEGTHIRAN 2.0 Drive folder lists more domains.)
+- Benefits: remote internship, one-to-one mentor guidance, real-world projects, practical tasks, portfolio development, internship completion certificate, industry exposure.
+
+Internship workflow (5 steps):
+1. Register - create an internship profile through Megthiran.
+2. Select Domain - choose a technology or non-technology domain.
+3. Learn and Explore - access learning resources and mentor-led sessions.
+4. Build Projects - complete assigned practical tasks and projects.
+5. Earn Recognition - receive a completion certificate after successful delivery.
+
+Other Megsyra programs:
+- Megthiran: industry internship.
+- SkillUp: skill development.
+- BuildX: project-based learning.
+- CareerLaunch: career readiness.
+- InnoSprint: campus innovation.
+- EduRise: faculty and institutional development.
+
+Contact:
+- Website: https://www.megsyra.in/
+- Internship portal: https://www.megthiran.in/
+- Email: megsyrasolutions@gmail.com
+- LinkedIn: Megsyra Solutions
+
+Not confirmed (do not claim): a dedicated AI assistant builder, specific LLM integrations, API access, an AI deployment platform, mentor availability for a specific project. Confirm these directly with the organization.
