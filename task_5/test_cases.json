@@ -1,0 +1,27 @@
+[
+  {
+    "context": "Megthiran is a 3-month virtual internship program. Interns submit weekly tasks every Friday before 6 PM. Late submissions lose 10% marks. Certificates are issued only after all six tasks are completed.",
+    "question": "When must weekly tasks be submitted?",
+    "reference": "Every Friday before 6 PM."
+  },
+  {
+    "context": "Megthiran is a 3-month virtual internship program. Interns submit weekly tasks every Friday before 6 PM. Late submissions lose 10% marks. Certificates are issued only after all six tasks are completed.",
+    "question": "What is the capital of France?",
+    "reference": "The information is not available in the context."
+  },
+  {
+    "context": "Megthiran is a 3-month virtual internship program. Interns submit weekly tasks every Friday before 6 PM. Late submissions lose 10% marks. Certificates are issued only after all six tasks are completed.",
+    "question": "How much stipend do interns receive per month?",
+    "reference": "The information is not available in the context."
+  },
+  {
+    "context": "Megthiran is a 3-month virtual internship program. Interns submit weekly tasks every Friday before 6 PM. Late submissions lose 10% marks. Certificates are issued only after all six tasks are completed.",
+    "question": "What is the penalty for late submission?",
+    "reference": "10% marks are deducted."
+  },
+  {
+    "context": "Retrieval-Augmented Generation (RAG) combines a retriever that finds relevant documents with a language model that writes the answer using those documents. This reduces hallucination and allows answers to use up-to-date private data.",
+    "question": "Why is RAG useful?",
+    "reference": "It reduces hallucination and lets answers use up-to-date private data."
+  }
+]
